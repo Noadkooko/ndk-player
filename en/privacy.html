@@ -48,6 +48,7 @@
 <li><a href="#sync">Sync between your devices (optional)</a></li>
 <li><a href="#third-parties">Third-party services contacted directly by your device</a></li>
 <li><a href="#purchases">Purchases and subscription</a></li>
+<li><a href="#feedback">Reporting a problem</a></li>
 <li><a href="#tracking">No trackers, no ads, no cookies</a></li>
 <li><a href="#website">This website</a></li>
 <li><a href="#rights">Your rights</a></li>
@@ -131,19 +132,30 @@
 </ul>
 
 <h2 id="purchases">5. Purchases and subscription</h2>
-<p>Purchases (optional subscription) are sold and handled by Apple. We never see your payment methods, your name or your Apple Account. Apple only sends us aggregate sales reports. To unlock the subscription on all your devices, the app may send our server the proof of purchase signed by Apple (transaction numbers and dates, without identity or payment method). <span class="todo">[To be completed: check this paragraph once the subscription is in place]</span></p>
+<p>The optional “NDK Player Plus” subscription is sold and handled by Apple. We never see your payment methods, your name or your Apple Account. The app checks the subscription on your device with Apple’s tools: nothing is sent to our server for this. Apple only sends us aggregate sales reports.</p>
+<h3>Gifted access</h3>
+<p>The publisher may give the subscription to some people. To find out, the app computes a “support ID” on your device (10 characters, shown in <span class="path">Settings › NDK Player Plus</span>) with a one-way calculation: it cannot be used to recover your login details or your subscription. The app sends it to our server, which answers whether gifted access is attached to it. The server only keeps an ID if the publisher has gifted the subscription to it (with the end date and a short note from the publisher), until the publisher removes it.</p>
 
-<h2 id="tracking">6. No trackers, no ads, no cookies</h2>
+<h2 id="feedback">6. Reporting a problem</h2>
+<p>If you use “Report a Problem” in the app, we receive:</p>
+<ul>
+<li>The topic and the text you write, and your email address <strong>only if you give it</strong> (to reply to you, nothing else);</li>
+<li>The device model and system, the app version and the support ID;</li>
+<li>If you leave it checked, technical information you can read before sending: language, account type, subscription status, audio output (for example the name of your AirPlay device) and the latest player events.</li>
+</ul>
+<p>Video addresses, login details and passwords are removed before sending, and removed again by the server if any remained. Reports are only used to fix the app. They are deleted from the server as soon as the publisher retrieves them, and at the latest after 6 months; the publisher’s copy is kept while the problem is handled. Legal basis: legitimate interest in fixing the app’s defects (article 6.1.f GDPR), and your request when you expect a reply. The IP address is only used, in memory, to limit abusive submissions.</p>
+
+<h2 id="tracking">7. No trackers, no ads, no cookies</h2>
 <ul>
 <li>No analytics, advertising or tracking tools in the app or on this website.</li>
 <li>No selling or sharing of your data for commercial purposes.</li>
 <li>If you agreed to it in your device settings, Apple may send us anonymous crash reports.</li>
 </ul>
 
-<h2 id="website">7. This website</h2>
+<h2 id="website">8. This website</h2>
 <p>This website uses no cookies, no scripts, and no fonts or images loaded from other sites. It is hosted by GitHub, which may technically log visitors’ IP addresses for the security of its service: see the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
 
-<h2 id="rights">8. Your rights</h2>
+<h2 id="rights">9. Your rights</h2>
 <p>You have the right to access your data, rectify it, erase it, receive it in a readable format (portability), restrict its processing and object to it. As we know neither your name nor your email address, most of these rights are exercised directly in the app:</p>
 <ul>
 <li><strong>Export</strong>: <span class="path">Settings › Account › Export My Data…</span> (Mac, iPhone, iPad): a readable file (JSON) with, for each profile, your favorites, history, resume points, words and statistics.</li>
@@ -155,10 +167,10 @@
 <p>For any other request: <span class="todo">[To be completed: contact email address]</span>. We reply within one month. We may ask you to perform the operation from your device, the only way to prove that the sync is yours.</p>
 <p>If you believe your rights are not respected, you can lodge a complaint with the French data protection authority, the CNIL: <a href="https://www.cnil.fr/fr/plaintes">cnil.fr/fr/plaintes</a>, or with the authority of your country of residence.</p>
 
-<h2 id="children">9. Children</h2>
+<h2 id="children">10. Children</h2>
 <p>NDK Player is not specifically aimed at children and asks them for no data. The content displayed comes only from the source added by the user; hidden categories and their code help keep it out of sight.</p>
 
-<h2 id="changes">10. Changes</h2>
+<h2 id="changes">11. Changes</h2>
 <p>This policy may change along with the app. The update date appears at the top of the page; any significant change will also be announced in the app.</p>
 </main>
 <footer class="site-footer">
