@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Aide · NDK Player</title>
+<meta name="description" content="Aide de l’appli NDK Player : connexion, synchronisation, AirPlay, sous-titres, abonnement.">
+<link rel="canonical" href="https://noadkooko.github.io/ndk-player/aide.html">
+<link rel="alternate" hreflang="fr" href="https://noadkooko.github.io/ndk-player/aide.html">
+<link rel="alternate" hreflang="en" href="https://noadkooko.github.io/ndk-player/en/support.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6E57'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="banner" role="note">Site en préparation : certaines informations restent à compléter.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="NDK Player, accueil"><span class="logo" aria-hidden="true"></span>NDK Player</a>
+    <div class="lang"><span aria-current="true">FR</span> / <a href="en/support.html" hreflang="en" lang="en" title="English version">EN</a></div>
+  </div>
+  <nav class="wrap nav" aria-label="Menu principal">
+    <ul><li><a href="index.html">Accueil</a></li><li><a href="aide.html" aria-current="page">Aide</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="conditions.html">Conditions</a></li><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="licences.html">Licences</a></li><li><a href="ayants-droit.html">Ayants droit</a></li></ul>
+  </nav>
+</header>
+<main id="contenu" class="wrap">
+<h1>Aide</h1>
+<p class="lead">Les réponses aux questions les plus courantes. Les noms des réglages sont ceux de l’appli en français ; sur Mac, la rubrique « Synchronisation » des réglages s’appelle « Synchro ».</p>
+
+<nav class="toc" aria-label="Sommaire">
+<strong>Sommaire</strong>
+<ul>
+<li><a href="#connexion">Se connecter</a></li>
+<li><a href="#guide">Guide TV</a></li>
+<li><a href="#synchro">Synchroniser vos appareils</a></li>
+<li><a href="#airplay">AirPlay et Cast</a></li>
+<li><a href="#sous-titres">Sous-titres</a></li>
+<li><a href="#tmdb">TMDB (facultatif)</a></li>
+<li><a href="#masquees">Catégories masquées</a></li>
+<li><a href="#donnees">Exporter ou effacer vos données</a></li>
+<li><a href="#abonnement">Abonnement</a></li>
+<li><a href="#problemes">Problèmes fréquents</a></li>
+<li><a href="#contact">Nous contacter</a></li>
+</ul>
+</nav>
+
+<div class="notice" role="note">
+<strong>Avertissement</strong>
+<p>NDK Player ne fournit aucun contenu : aucune chaîne, aucun film, aucune série. Utilisez uniquement des abonnements que vous avez le droit d’utiliser. Aucun lien avec un fournisseur.</p>
+</div>
+
+<h2 id="connexion">Se connecter</h2>
+<p>NDK Player ne fournit aucun abonnement : vous utilisez celui que vous avez déjà auprès de votre fournisseur. Au premier lancement, choisissez le type de compte :</p>
+<ul>
+<li><strong>Identifiants</strong> : l’adresse du serveur (par exemple <code>http://serveur.com:8080</code>), l’identifiant et le mot de passe donnés par votre fournisseur. Ce mode fonctionne avec les fournisseurs compatibles avec l’API Xtream.</li>
+<li><strong>Lien M3U</strong> : collez le lien de votre liste. Il reste caché, car il contient souvent votre identifiant et votre mot de passe.</li>
+<li><strong>Fichier</strong> : ouvrez le fichier de votre liste (<code>.m3u</code> ou <code>.m3u8</code>). L’appli en garde une copie : la liste ne change plus tant que vous n’en choisissez pas une nouvelle.</li>
+</ul>
+<p>Vos identifiants sont rangés dans le Trousseau de l’appareil et ne nous sont jamais envoyés.</p>
+<p><strong>Votre fournisseur change souvent d’adresse ?</strong> Ajoutez ses autres adresses dans <span class="path">Réglages › Compte › Adresses du serveur</span> : si l’une ne répond plus, l’appli passe seule à la suivante.</p>
+<p><strong>Nouveau code d’abonnement ?</strong> <span class="path">Réglages › Compte › Nouvel abonnement…</span> : vous gardez votre historique, vos favoris, vos reprises, vos profils et votre synchronisation.</p>
+
+<h2 id="guide">Guide TV</h2>
+<p>Avec des identifiants de fournisseur, le guide des programmes arrive tout seul. Avec une liste M3U, ajoutez l’adresse du guide donnée par votre fournisseur (format XMLTV, <code>.xml</code> ou <code>.xml.gz</code>) dans <span class="path">Réglages › Compte › Guide TV</span>.</p>
+
+<h2 id="synchro">Synchroniser vos appareils</h2>
+<p>La synchronisation partage vos profils, favoris, reprises, historique, statistiques, sous-titres et réglages entre votre Mac, votre iPhone, votre iPad et votre Apple TV.</p>
+<ul>
+<li><strong>Avec des identifiants ou un lien M3U</strong> : connectez-vous avec le même abonnement sur chaque appareil, puis acceptez « Synchroniser vos appareils ? ». Il n’y a rien d’autre à taper ni à retenir.</li>
+<li><strong>Avec un fichier M3U</strong> : sur l’appareil qui a le fichier, choisissez un nom et un mot de passe dans <span class="path">Réglages › Synchronisation › Synchronisation de cette liste</span>. Sur les autres appareils, à l’écran de connexion, choisissez <span class="path">Fichier › Fichier d’un autre appareil…</span> et tapez ce nom et ce mot de passe : la liste arrive chiffrée.</li>
+<li><strong>Mot de passe personnel</strong> (facultatif) : <span class="path">Réglages › Synchronisation › Avancé</span>. Il protège votre synchronisation contre une personne qui connaîtrait vos identifiants d’abonnement. Gardez-le bien : sans appareil encore connecté, il ne peut pas être retrouvé.</li>
+<li><strong>Arrêter</strong> : <span class="path">Réglages › Synchronisation</span>. Vos données restent sur l’appareil.</li>
+</ul>
+<p>Les nouvelles synchronisations sont chiffrées de bout en bout. Détails dans la <a href="confidentialite.html#synchro">politique de confidentialité</a>.</p>
+
+<h2 id="airplay">AirPlay et Cast</h2>
+<ul>
+<li>Pendant la lecture, touchez le bouton <strong>AirPlay</strong> et choisissez votre téléviseur ou votre Apple TV.</li>
+<li>Les fichiers que la TV ne lit pas seule (par exemple des <code>.mkv</code>, ou des sous-titres intégrés) sont préparés en direct par votre Mac, iPhone ou iPad : gardez l’appli ouverte et l’appareil sur le même réseau Wi-Fi que la TV.</li>
+<li>Le bouton <strong>Enceintes AirPlay</strong> envoie seulement le son vers des enceintes AirPlay, l’image restant sur l’appareil.</li>
+<li>Les appareils compatibles Cast de votre réseau sont proposés par le bouton <strong>Cast</strong>.</li>
+<li>Vous avez une Apple TV ? Installez NDK Player directement dessus : c’est la meilleure qualité.</li>
+<li>Beaucoup d’abonnements n’autorisent qu’<strong>une seule lecture à la fois</strong> : arrêtez la lecture sur vos autres appareils avant de lancer une vidéo.</li>
+</ul>
+
+<h2 id="sous-titres">Sous-titres</h2>
+<ul>
+<li><strong>Pistes intégrées</strong> : choisissez la langue des sous-titres et de l’audio dans le lecteur. Vos choix sont retenus par film et par série.</li>
+<li><strong>Importer un fichier</strong> : ajoutez un fichier de sous-titres (par exemple <code>.srt</code>) depuis le lecteur.</li>
+<li><strong>Rechercher en ligne</strong> : ajoutez dans <span class="path">Réglages › Sous-titres</span> une clé d’API OpenSubtitles (gratuite, guide dans l’appli) et, si vous le souhaitez, votre compte OpenSubtitles pour avoir plus de téléchargements par jour. Puis, dans le lecteur : <span class="path">Sous-titres › Rechercher en ligne…</span>.</li>
+<li><strong>Calage automatique</strong> : l’appli écoute les dialogues, sur l’appareil, pour garder les sous-titres ajoutés bien calés, même s’ils ont été faits pour une autre version de la vidéo. Réglage : <span class="path">Réglages › Lecture › Suivi continu des sous-titres ajoutés</span>.</li>
+<li><strong>Apple TV</strong> : avec l’option <span class="path">Son multicanal (5.1)</span> (barre de son, home cinéma), le calage automatique n’est plus possible ; désactivez-la pour le retrouver.</li>
+</ul>
+
+<h2 id="tmdb">TMDB (facultatif)</h2>
+<p>L’appli fonctionne sans TMDB, avec les informations de votre fournisseur. Avec votre propre clé TMDB (gratuite, guide dans l’appli), vous obtenez des fiches plus riches, des affiches, des recommandations et des filtres (genre, pays, durée, note…). Ajoutez la clé dans <span class="path">Réglages › TMDB</span> ; l’interrupteur « Utiliser TMDB » permet de le couper en gardant la clé.</p>
+
+<h2 id="masquees">Catégories masquées</h2>
+<ul>
+<li>Faites un clic droit (Mac) ou un appui long (iPhone, iPad, Apple TV) sur le nom d’une catégorie, puis <strong>Masquer la catégorie</strong>.</li>
+<li>Elle quitte la liste, l’accueil et la recherche, et rejoint le groupe <strong>Catégories masquées</strong>, en bas des catégories, protégé par un code à 4 chiffres propre à chaque appareil (Face ID ou Touch ID possibles). Certaines catégories de votre fournisseur y sont rangées d’office.</li>
+<li>Le groupe n’apparaît que si l’interrupteur <span class="path">Réglages › Contenu › Afficher les catégories masquées</span> est allumé pour le profil.</li>
+<li>Code oublié : utilisez « Code oublié ? » dans la fenêtre du code, puis choisissez-en un nouveau.</li>
+</ul>
+
+<h2 id="donnees">Exporter ou effacer vos données</h2>
+<ul>
+<li><strong>Exporter</strong> : <span class="path">Réglages › Compte › Exporter mes données…</span> (Mac, iPhone, iPad).</li>
+<li><strong>Effacer du serveur de synchronisation</strong> : <span class="path">Réglages › Synchronisation › Effacer mes données du serveur…</span> (ou « Supprimer mon compte de synchronisation… »). Ce qui est sur vos appareils y reste.</li>
+<li><strong>Effacer l’historique</strong> d’un profil : <span class="path">Réglages › Contenu › Effacer l’historique…</span>.</li>
+<li><strong>Tout effacer d’un appareil</strong> : supprimez l’appli.</li>
+</ul>
+
+<h2 id="abonnement">Abonnement</h2>
+<ul>
+<li><strong>Restaurer</strong> : sur un nouvel appareil, utilisez « Restaurer les achats » dans l’écran de l’abonnement de l’appli, avec le même compte Apple.</li>
+<li><strong>Gérer ou résilier</strong> : dans les réglages de votre compte Apple, rubrique Abonnements. Sur iPhone et iPad : Réglages › votre nom › Abonnements. Sur Mac : App Store › votre nom › Réglages du compte › Abonnements. Sur Apple TV : Réglages › Utilisateurs et comptes › votre compte › Abonnements. Résiliez au moins 24 heures avant la fin de la période pour éviter le renouvellement.</li>
+<li><strong>Remboursement</strong> : les paiements sont gérés par Apple ; demandez-le sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+<p>Voir aussi les <a href="conditions.html#abonnement">conditions de l’abonnement</a>.</p>
+
+<h2 id="problemes">Problèmes fréquents</h2>
+<details>
+<summary>« Lecture impossible »</summary>
+<p>Le fournisseur envoie parfois une page vide à la place de la vidéo. Touchez « Essayer une autre version » si le titre existe en plusieurs versions, ou réessayez plus tard. Vérifiez aussi qu’aucun autre appareil ne lit déjà une vidéo avec le même abonnement.</p>
+</details>
+<details>
+<summary>Impossible de se connecter</summary>
+<p>Vérifiez l’adresse du serveur (avec <code>http://</code> et le numéro de port s’il y en a un), l’identifiant et le mot de passe, et que votre abonnement est encore actif. En cas de doute, contactez votre fournisseur : NDK Player n’a pas accès à votre abonnement.</p>
+</details>
+<details>
+<summary>La TV reste « en connexion » en AirPlay</summary>
+<p>Vérifiez que l’appareil et la TV sont sur le même réseau, et que NDK Player a l’autorisation « Réseau local » (réglages de confidentialité de l’appareil).</p>
+</details>
+
+<h2 id="contact">Nous contacter</h2>
+<p>Une question, un problème ? Écrivez à <span class="todo">[À compléter : adresse e-mail d’assistance]</span>. Indiquez votre appareil, sa version du système et la version de l’appli (<span class="path">Réglages › À propos et licences</span> ; sur Mac : menu NDK Player › À propos de NDK Player). N’envoyez jamais vos identifiants ni l’adresse de vos vidéos.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Liens légaux"><ul><li><a href="aide.html">Aide</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="conditions.html">Conditions</a></li><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="licences.html">Licences</a></li><li><a href="ayants-droit.html">Ayants droit</a></li></ul></nav>
+    <p>NDK Player est un lecteur : il ne fournit aucun contenu et n’a aucun lien avec les fournisseurs.</p>
+    <p>© 2026 NDK Player</p>
+  </div>
+</footer>
+</body>
+</html>

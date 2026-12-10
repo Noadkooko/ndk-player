@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Sources de FFmpeg · NDK Player</title>
+<meta name="description" content="Sources et scripts de compilation de FFmpeg utilisés par NDK Player (LGPL 2.1).">
+<link rel="canonical" href="https://noadkooko.github.io/ndk-player/ffmpeg/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6E57'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="banner" role="note">Site en préparation : certaines informations restent à compléter.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="NDK Player, accueil"><span class="logo" aria-hidden="true"></span>NDK Player</a>
+    <div class="lang"><a href="#fr" hreflang="fr">FR</a> / <a href="#en" hreflang="en" lang="en">EN</a></div>
+  </div>
+  <nav class="wrap nav" aria-label="Menu principal">
+    <ul><li><a href="../index.html">Accueil</a></li><li><a href="../aide.html">Aide</a></li><li><a href="../confidentialite.html">Confidentialité</a></li><li><a href="../conditions.html">Conditions</a></li><li><a href="../mentions-legales.html">Mentions légales</a></li><li><a href="../licences.html" aria-current="page">Licences</a></li><li><a href="../ayants-droit.html">Ayants droit</a></li></ul>
+  </nav>
+</header>
+<main id="contenu" class="wrap">
+<section id="fr">
+<h1>Sources de FFmpeg</h1>
+<p class="lead">NDK Player utilise FFmpeg 9.0.2 sous licence <a href="../licenses/LGPL-2.1.txt">GNU LGPL 2.1</a> (ou plus récente), sans aucune partie GPL ni « nonfree ».</p>
+<h2>Sources exactes</h2>
+<p><a href="https://github.com/Noadkooko/ndk-player/releases/download/ffmpeg-9.0.2/ffmpeg-9.0.2.tar.xz">ffmpeg-9.0.2.tar.xz</a> : 12 040 788 octets, SHA-256 <code>8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e</code>, identique à <a href="https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz">ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz</a>. Les sources de FFmpeg ne sont pas modifiées.</p>
+<h2>Nos fichiers</h2>
+<p>Scripts de compilation (avec la ligne <code>configure</code> complète), notre petite enveloppe en C pour iPhone et iPad (sous la même licence que FFmpeg), et les autorisations du programme du Mac :</p>
+<ul>
+<li><a href="Scripts/build-ffmpeg.sh"><code>Scripts/build-ffmpeg.sh</code></a></li>
+<li><a href="Scripts/build-ffmpeg-ios.sh"><code>Scripts/build-ffmpeg-ios.sh</code></a></li>
+<li><a href="Vendor/FFmpeg-iOS/ndk_ffmpeg.c"><code>Vendor/FFmpeg-iOS/ndk_ffmpeg.c</code></a></li>
+<li><a href="Vendor/FFmpeg-iOS/include/ndk_ffmpeg.h"><code>Vendor/FFmpeg-iOS/include/ndk_ffmpeg.h</code></a></li>
+<li><a href="Vendor/FFmpeg/ffmpeg.entitlements"><code>Vendor/FFmpeg/ffmpeg.entitlements</code></a></li>
+<li><a href="README.md"><code>README.md</code></a></li>
+</ul>
+<h2>Recompiler et remplacer</h2>
+<ul>
+<li><strong>Mac</strong> : <code>zsh Scripts/build-ffmpeg.sh &lt;sources&gt;</code> produit le programme <code>ffmpeg</code>, à mettre à la place de <code>NDK Player.app/Contents/Helpers/ffmpeg</code>, puis signer de nouveau.</li>
+<li><strong>iPhone et iPad</strong> : <code>zsh Scripts/build-ffmpeg-ios.sh &lt;sources&gt;</code> produit <code>NDKFFmpeg.framework</code>, à mettre à la place de <code>NDK Player.app/Frameworks/NDKFFmpeg.framework</code>, puis signer de nouveau l’appli avec votre certificat.</li>
+</ul>
+<p>Mode d’emploi complet, commandes comprises : <a href="README.md">README.md</a>. Retour à la page <a href="../licences.html">Licences</a>.</p>
+</section>
+
+<section id="en" lang="en">
+<h2>FFmpeg sources (English)</h2>
+<p>NDK Player uses FFmpeg 9.0.2 under the <a href="../licenses/LGPL-2.1.txt">GNU LGPL 2.1</a> (or later), without any GPL or “nonfree” part.</p>
+<h3>Exact sources</h3>
+<p><a href="https://github.com/Noadkooko/ndk-player/releases/download/ffmpeg-9.0.2/ffmpeg-9.0.2.tar.xz">ffmpeg-9.0.2.tar.xz</a>: 12,040,788 bytes, SHA-256 <code>8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e</code>, identical to <a href="https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz">ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz</a>. The FFmpeg sources are not modified.</p>
+<h3>Our files</h3>
+<p>Build scripts (with the full <code>configure</code> line), our small C wrapper for iPhone and iPad (under the same license as FFmpeg), and the entitlements of the Mac program: see the list above.</p>
+<h3>Rebuilding and replacing</h3>
+<ul>
+<li><strong>Mac</strong>: <code>zsh Scripts/build-ffmpeg.sh &lt;sources&gt;</code> builds the <code>ffmpeg</code> program, which replaces <code>NDK Player.app/Contents/Helpers/ffmpeg</code>; then re-sign.</li>
+<li><strong>iPhone and iPad</strong>: <code>zsh Scripts/build-ffmpeg-ios.sh &lt;sources&gt;</code> builds <code>NDKFFmpeg.framework</code>, which replaces <code>NDK Player.app/Frameworks/NDKFFmpeg.framework</code>; then re-sign the app with your certificate.</li>
+</ul>
+<p>Full instructions, including commands: <a href="README.md">README.md</a>. Back to the <a href="../en/licenses.html">Licenses</a> page.</p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Liens légaux"><ul><li><a href="../aide.html">Aide</a></li><li><a href="../confidentialite.html">Confidentialité</a></li><li><a href="../conditions.html">Conditions</a></li><li><a href="../mentions-legales.html">Mentions légales</a></li><li><a href="../licences.html">Licences</a></li><li><a href="../ayants-droit.html">Ayants droit</a></li></ul></nav>
+    <p>NDK Player est un lecteur : il ne fournit aucun contenu et n’a aucun lien avec les fournisseurs.</p>
+    <p>© 2026 NDK Player</p>
+  </div>
+</footer>
+</body>
+</html>

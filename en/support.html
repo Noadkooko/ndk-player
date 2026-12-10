@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Support · NDK Player</title>
+<meta name="description" content="NDK Player support: signing in, sync, AirPlay, subtitles, subscription.">
+<link rel="canonical" href="https://noadkooko.github.io/ndk-player/en/support.html">
+<link rel="alternate" hreflang="fr" href="https://noadkooko.github.io/ndk-player/aide.html">
+<link rel="alternate" hreflang="en" href="https://noadkooko.github.io/ndk-player/en/support.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6E57'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<div class="banner" role="note">Site under construction: some information is still to be completed.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="NDK Player, home"><span class="logo" aria-hidden="true"></span>NDK Player</a>
+    <div class="lang"><a href="../aide.html" hreflang="fr" lang="fr" title="Version française">FR</a> / <span aria-current="true">EN</span></div>
+  </div>
+  <nav class="wrap nav" aria-label="Main menu">
+    <ul><li><a href="index.html">Home</a></li><li><a href="support.html" aria-current="page">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="legal.html">Legal notice</a></li><li><a href="licenses.html">Licenses</a></li><li><a href="rights-holders.html">Rights holders</a></li></ul>
+  </nav>
+</header>
+<main id="contenu" class="wrap">
+<h1>Support</h1>
+<p class="lead">Answers to the most common questions. Setting names are those of the app in English.</p>
+
+<nav class="toc" aria-label="Contents">
+<strong>Contents</strong>
+<ul>
+<li><a href="#sign-in">Signing in</a></li>
+<li><a href="#guide">TV Guide</a></li>
+<li><a href="#sync">Syncing your devices</a></li>
+<li><a href="#airplay">AirPlay and Cast</a></li>
+<li><a href="#subtitles">Subtitles</a></li>
+<li><a href="#tmdb">TMDB (optional)</a></li>
+<li><a href="#hidden">Hidden categories</a></li>
+<li><a href="#data">Exporting or erasing your data</a></li>
+<li><a href="#subscription">Subscription</a></li>
+<li><a href="#problems">Common problems</a></li>
+<li><a href="#contact">Contact us</a></li>
+</ul>
+</nav>
+
+<div class="notice" role="note">
+<strong>Notice</strong>
+<p>NDK Player provides no content: no channels, no movies, no series. Only use subscriptions you have the right to use. No connection with any provider.</p>
+</div>
+
+<h2 id="sign-in">Signing in</h2>
+<p>NDK Player provides no subscription: you use the one you already have with your provider. On first launch, choose the account type:</p>
+<ul>
+<li><strong>Login</strong>: the server address (for example <code>http://server.com:8080</code>), the username and the password given by your provider. This mode works with providers compatible with the Xtream API.</li>
+<li><strong>M3U Link</strong>: paste your playlist link. It stays hidden, as it often contains your username and password.</li>
+<li><strong>File</strong>: open your playlist file (<code>.m3u</code> or <code>.m3u8</code>). The app keeps a copy: the playlist does not change until you choose a new one.</li>
+</ul>
+<p>Your login details are stored in the device’s Keychain and are never sent to us.</p>
+<p><strong>Your provider often changes address?</strong> Add its other addresses in <span class="path">Settings › Account › Server Addresses</span>: if one stops responding, the app switches to the next one on its own.</p>
+<p><strong>New subscription code?</strong> <span class="path">Settings › Account › New subscription…</span>: you keep your history, favorites, resume points, profiles and sync.</p>
+
+<h2 id="guide">TV Guide</h2>
+<p>With provider login details, the program guide comes automatically. With an M3U playlist, add the guide address given by your provider (XMLTV format, <code>.xml</code> or <code>.xml.gz</code>) in <span class="path">Settings › Account › TV Guide</span>.</p>
+
+<h2 id="sync">Syncing your devices</h2>
+<p>Sync shares your profiles, favorites, resume points, history, statistics, subtitles and settings between your Mac, iPhone, iPad and Apple TV.</p>
+<ul>
+<li><strong>With login details or an M3U link</strong>: sign in with the same subscription on each device, then accept “Sync your devices?”. There is nothing else to type or remember.</li>
+<li><strong>With an M3U file</strong>: on the device that has the file, choose a name and a password in <span class="path">Settings › Sync › Sync This Playlist</span>. On your other devices, on the sign-in screen, choose <span class="path">File › File from Another Device…</span> and enter that name and password: the playlist arrives encrypted.</li>
+<li><strong>Personal password</strong> (optional): <span class="path">Settings › Sync › Advanced</span>. It protects your sync against someone who knows your subscription login details. Keep it safe: without a device that is still connected, it cannot be recovered.</li>
+<li><strong>Stop</strong>: <span class="path">Settings › Sync</span>. Your data stays on the device.</li>
+</ul>
+<p>New syncs are end-to-end encrypted. Details in the <a href="privacy.html#sync">privacy policy</a>.</p>
+
+<h2 id="airplay">AirPlay and Cast</h2>
+<ul>
+<li>During playback, tap the <strong>AirPlay</strong> button and choose your TV or Apple TV.</li>
+<li>Files the TV cannot play on its own (for example <code>.mkv</code> files, or built-in subtitles) are prepared live by your Mac, iPhone or iPad: keep the app open and the device on the same Wi-Fi network as the TV.</li>
+<li>The <strong>AirPlay Speakers</strong> button sends only the sound to AirPlay speakers, while the picture stays on the device.</li>
+<li>Cast-compatible devices on your network are offered through the <strong>Cast</strong> button.</li>
+<li>Have an Apple TV? Install NDK Player directly on it: that gives the best quality.</li>
+<li>Many subscriptions allow <strong>only one stream at a time</strong>: stop playback on your other devices before starting a video.</li>
+</ul>
+
+<h2 id="subtitles">Subtitles</h2>
+<ul>
+<li><strong>Built-in tracks</strong>: choose the subtitle and audio language in the player. Your choices are remembered for each movie and series.</li>
+<li><strong>Import a file</strong>: add a subtitle file (for example <code>.srt</code>) from the player.</li>
+<li><strong>Search online</strong>: in <span class="path">Settings › Subtitles</span>, add an OpenSubtitles API key (free, guide in the app) and, if you wish, your OpenSubtitles account for more downloads per day. Then, in the player: <span class="path">Subtitles › Search Online…</span>.</li>
+<li><strong>Automatic timing</strong>: the app listens to the dialogue, on the device, to keep added subtitles in sync, even if they were made for another version of the video. Setting: <span class="path">Settings › Playback › Continuous Tracking of Added Subtitles</span>.</li>
+<li><strong>Apple TV</strong>: with the <span class="path">Multichannel Sound (5.1)</span> option (soundbar, home cinema), automatic timing is no longer possible; turn it off to get it back.</li>
+</ul>
+
+<h2 id="tmdb">TMDB (optional)</h2>
+<p>The app works without TMDB, using your provider’s information. With your own TMDB key (free, guide in the app), you get richer details, posters, recommendations and filters (genre, country, length, rating…). Add the key in <span class="path">Settings › TMDB</span>; the “Use TMDB” switch turns it off while keeping the key.</p>
+
+<h2 id="hidden">Hidden categories</h2>
+<ul>
+<li>Right-click (Mac) or long-press (iPhone, iPad, Apple TV) a category name, then choose <strong>Hide Category</strong>.</li>
+<li>It leaves the list, the home screen and search, and moves to the <strong>Hidden Categories</strong> group at the bottom of the categories, protected by a 4-digit code specific to each device (Face ID or Touch ID can be used). Some of your provider’s categories are placed there by default.</li>
+<li>The group only appears if <span class="path">Settings › Content › Show Hidden Categories</span> is turned on for the profile.</li>
+<li>Forgot the code? Use “Forgot the code?” in the code window, then choose a new one.</li>
+</ul>
+
+<h2 id="data">Exporting or erasing your data</h2>
+<ul>
+<li><strong>Export</strong>: <span class="path">Settings › Account › Export My Data…</span> (Mac, iPhone, iPad).</li>
+<li><strong>Erase from the sync server</strong>: <span class="path">Settings › Sync › Erase My Data from the Server…</span> (or “Delete My Sync Account…”). What is on your devices stays there.</li>
+<li><strong>Erase a profile’s history</strong>: <span class="path">Settings › Content › Erase History…</span>.</li>
+<li><strong>Erase everything from a device</strong>: delete the app.</li>
+</ul>
+
+<h2 id="subscription">Subscription</h2>
+<ul>
+<li><strong>Restore</strong>: on a new device, use “Restore Purchases” on the app’s subscription screen, with the same Apple Account.</li>
+<li><strong>Manage or cancel</strong>: in your Apple Account settings, under Subscriptions. On iPhone and iPad: Settings › your name › Subscriptions. On Mac: App Store › your name › Account Settings › Subscriptions. On Apple TV: Settings › Users and Accounts › your account › Subscriptions. Cancel at least 24 hours before the end of the period to avoid renewal.</li>
+<li><strong>Refund</strong>: payments are handled by Apple; request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+<p>See also the <a href="terms.html#subscription">subscription terms</a>.</p>
+
+<h2 id="problems">Common problems</h2>
+<details>
+<summary>“Can’t Play”</summary>
+<p>Providers sometimes send an empty page instead of the video. Tap “Try Another Version” if the title exists in several versions, or try again later. Also check that no other device is already playing a video with the same subscription.</p>
+</details>
+<details>
+<summary>Unable to sign in</summary>
+<p>Check the server address (with <code>http://</code> and the port number if there is one), the username and the password, and that your subscription is still active. If in doubt, contact your provider: NDK Player has no access to your subscription.</p>
+</details>
+<details>
+<summary>The TV stays “connecting” over AirPlay</summary>
+<p>Check that the device and the TV are on the same network, and that NDK Player has “Local Network” permission (the device’s privacy settings).</p>
+</details>
+
+<h2 id="contact">Contact us</h2>
+<p>A question or a problem? Write to <span class="todo">[To be completed: support email address]</span>. Please mention your device, its system version and the app version (<span class="path">Settings › About and Licenses</span>; on Mac: NDK Player menu › About NDK Player). Never send your login details or the addresses of your videos.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Legal links"><ul><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="legal.html">Legal notice</a></li><li><a href="licenses.html">Licenses</a></li><li><a href="rights-holders.html">Rights holders</a></li></ul></nav>
+    <p>NDK Player is a player: it provides no content and has no connection with any provider.</p>
+    <p>© 2026 NDK Player</p>
+  </div>
+</footer>
+</body>
+</html>

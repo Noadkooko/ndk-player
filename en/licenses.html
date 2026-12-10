@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Licenses · NDK Player</title>
+<meta name="description" content="Licenses of the open-source libraries used by NDK Player (VLCKit, FFmpeg) and sources.">
+<link rel="canonical" href="https://noadkooko.github.io/ndk-player/en/licenses.html">
+<link rel="alternate" hreflang="fr" href="https://noadkooko.github.io/ndk-player/licences.html">
+<link rel="alternate" hreflang="en" href="https://noadkooko.github.io/ndk-player/en/licenses.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6E57'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<div class="banner" role="note">Site under construction: some information is still to be completed.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="NDK Player, home"><span class="logo" aria-hidden="true"></span>NDK Player</a>
+    <div class="lang"><a href="../licences.html" hreflang="fr" lang="fr" title="Version française">FR</a> / <span aria-current="true">EN</span></div>
+  </div>
+  <nav class="wrap nav" aria-label="Main menu">
+    <ul><li><a href="index.html">Home</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="legal.html">Legal notice</a></li><li><a href="licenses.html" aria-current="page">Licenses</a></li><li><a href="rights-holders.html">Rights holders</a></li></ul>
+  </nav>
+</header>
+<main id="contenu" class="wrap">
+<h1>Licenses</h1>
+<p class="updated">Last updated: December 10, 2026</p>
+<p>NDK Player uses two open-source libraries, both under the <strong>GNU LGPL version 2.1</strong> (or later), and data from third-party services. The same information is available in the app: <span class="path">Settings › About and Licenses</span> (on Mac: NDK Player menu › About NDK Player).</p>
+
+<h2 id="vlckit">VLCKit</h2>
+<dl class="facts">
+<dt>Purpose</dt><dd>Video playback.</dd>
+<dt>Authors</dt><dd>© VideoLAN and the VLC authors.</dd>
+<dt>License</dt><dd>GNU LGPL 2.1 or later (<a href="../licenses/LGPL-2.1.txt">full text</a>).</dd>
+<dt>Version</dt><dd>4.0.0-a24, used unmodified, dynamically linked (<code>VLCKit.framework</code> library inside the app).</dd>
+<dt>Exact source code</dt><dd><a href="https://github.com/videolan/vlckit/tree/4.0.0-a24">github.com/videolan/vlckit, tag 4.0.0-a24</a> (revision <code>6cbc4e7b248aa51ec0906697abb30ecae47194b7</code>); official repository: <a href="https://code.videolan.org/videolan/VLCKit">code.videolan.org/videolan/VLCKit</a>. This version is built on libVLC revision <code>5dd4aebda</code> from <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a> (according to VideoLAN’s build script).</dd>
+<dt>Binary</dt><dd>Distributed by VideoLAN: <code>VLCKit-4.0-20260831-1526.zip</code> on download.videolan.org (SHA-256 <code>c61a42052ec4c1315325fba81f8893f4ccf639d92bf61dd1b3c37c3a2f26b8e3</code>).</dd>
+</dl>
+<p>VLC and the traffic cone are trademarks of VideoLAN. NDK Player is neither developed nor endorsed by VideoLAN; these names are only used here to credit the library.</p>
+<p><strong>Replacing VLCKit</strong>: rebuild VLCKit (or a modified version) from its sources, replace <code>VLCKit.framework</code> in the app’s <code>Frameworks</code> folder, then re-sign the app with your own certificate.</p>
+
+<h2 id="ffmpeg">FFmpeg</h2>
+<p><strong>This software uses code of <a href="https://ffmpeg.org">FFmpeg</a> (ffmpeg.org) licensed under the LGPL 2.1.</strong></p>
+<dl class="facts">
+<dt>Purpose</dt><dd>Preparing videos for AirPlay (remuxing, audio conversion, built-in subtitles) on Mac, iPhone and iPad. Not used on Apple TV.</dd>
+<dt>Version</dt><dd>FFmpeg 9.0.2, built by us, <strong>without any GPL or “nonfree” part</strong> (never <code>--enable-gpl</code>, <code>--enable-nonfree</code> or <code>--enable-version3</code>).</dd>
+<dt>License</dt><dd>GNU LGPL 2.1 or later (<a href="../licenses/LGPL-2.1.txt">full text</a>).</dd>
+<dt>Exact sources</dt><dd><a href="https://github.com/Noadkooko/ndk-player/releases/download/ffmpeg-9.0.2/ffmpeg-9.0.2.tar.xz">ffmpeg-9.0.2.tar.xz</a> (12,040,788 bytes, SHA-256 <code>8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e</code>), identical to the official file <a href="https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz">ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz</a>. The FFmpeg sources are not modified.</dd>
+<dt>Our files</dt><dd>The <a href="../ffmpeg/index.html">ffmpeg/</a> folder: build scripts (with the full <code>configure</code> line), our small C wrapper for iPhone and iPad, and instructions to rebuild and replace.</dd>
+</dl>
+
+<h3>Replacing FFmpeg in the app</h3>
+<ul>
+<li><strong>Mac</strong>: FFmpeg is a <strong>separate program</strong> inside the app: <code>NDK Player.app/Contents/Helpers/ffmpeg</code>. The app runs it with ordinary <code>ffmpeg</code> command lines. Build your version with <code>build-ffmpeg.sh</code>, replace this file, then sign it and re-sign the app.</li>
+<li><strong>iPhone and iPad</strong>: FFmpeg is a <strong>dynamic library</strong>, <code>NDKFFmpeg.framework</code>, in the app’s <code>Frameworks</code> folder. Only two functions of our wrapper are visible (<code>ndk_ffmpeg_run</code> and <code>ndk_ffmpeg_request_stop</code>). Build your version with <code>build-ffmpeg-ios.sh</code>, replace the library, then re-sign the app with your own certificate to install it.</li>
+</ul>
+<p>Details and commands: <a href="../ffmpeg/index.html">instructions</a>.</p>
+
+<h2 id="services">Data and services</h2>
+<ul>
+<li><strong>TMDB</strong>: this product uses the TMDB API but is not endorsed or certified by TMDB. Details, images and recommendations: <a href="https://www.themoviedb.org">themoviedb.org</a>.</li>
+<li><strong>JustWatch</strong>: streaming platform data (provided by TMDB): JustWatch.</li>
+<li><strong>OpenSubtitles</strong>: online subtitles: <a href="https://www.opensubtitles.com">OpenSubtitles.com</a>.</li>
+<li><strong>YouTube</strong>: trailers played with YouTube’s embedded player.</li>
+</ul>
+
+<h2 id="lgpl">License text</h2>
+<p>The full text of the GNU Lesser General Public License version 2.1: <a href="../licenses/LGPL-2.1.txt">licenses/LGPL-2.1.txt</a>.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Legal links"><ul><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="legal.html">Legal notice</a></li><li><a href="licenses.html">Licenses</a></li><li><a href="rights-holders.html">Rights holders</a></li></ul></nav>
+    <p>NDK Player is a player: it provides no content and has no connection with any provider.</p>
+    <p>© 2026 NDK Player</p>
+  </div>
+</footer>
+</body>
+</html>
